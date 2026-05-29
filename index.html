@@ -920,7 +920,8 @@
 
       const handleAdminLogin = (e) => {
         e.preventDefault();
-        if (adminPin.trim() === '42bersama') {
+        // 👉 PEMBARUAN KATA SANDI: PIN SEKARANG ADALAH " admin31 "
+        if (adminPin.trim() === 'admin31') {
           setIsAdminLoggedIn(true);
           showToast('Login Berhasil', 'success');
         } else showToast('PIN Salah', 'error');
